@@ -1,0 +1,1 @@
+{ "name": "emberwatch", "version": "1.0.0", "description": "Emberwatch: original multiplayer social-deduction game", "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=16" }, "license": "MIT" }
